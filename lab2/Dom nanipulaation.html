@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Roll 20</title>
+    </head>
+    <body>
+        <p id="para">Welcome to JavaScript Lab!</p>
+        <input type="text" id="newText" placeholder="Enter new text">
+        <br><br>
+        <button onclick="changeText()">Change Text</button>
+        <button onclick="changeColor()">Change Color</button>
+        <script>
+            function changeText() {
+                let text = document.getElementById("newText").value;
+                document.getElementById("para").innerHTML = text;
+            }
+            function changeColor() {
+                let para = document.getElementById("para");
+                if (para.style.color == "red") {
+                    para.style.color = "black";
+                }
+                else {
+                    para.style.color = "red";
+                }
+            }
+        </script>
+    </body>
+</html>

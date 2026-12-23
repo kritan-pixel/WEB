@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Roll:20</title>
+</head>
+<body>
+    <p>1st number:</p>
+    <input type="number" id="NUM-1">
+    <p>2nd number:</p>
+    <input type="number" id="NUM-2">
+    <br><br>
+    <button onclick="Add()">Add</button>
+    <button onclick="Subtract()">Subtract</button>
+    <button onclick="Multiply()">Multiply</button>
+    <button onclick="Divide()">Divide</button>
+    <h3>Result:</h3>
+    <p id="result">Result</p>
+    <script>
+        function Add() {
+            let a = document.getElementById("NUM-1").value;
+            let b = document.getElementById("NUM-2").value;
+            if (a == "" || b == "") {
+                document.getElementById("result").innerHTML = "Please enter both numbers.";
+            }
+            else {
+                document.getElementById("result").innerHTML = Number(a) + Number(b);
+            }
+        }
+        function Subtract() {
+            let a = document.getElementById("NUM-1").value;
+            let b = document.getElementById("NUM-2").value;
+
+            if (a == "" || b == "") {
+                document.getElementById("result").innerHTML = "Please enter both numbers.";
+            }
+            else {
+                document.getElementById("result").innerHTML = Number(a) - Number(b);
+            }
+        }
+        function Multiply() {
+            let a = document.getElementById("NUM-1").value;
+            let b = document.getElementById("NUM-2").value;
+            if (a == "" || b == "") {
+                document.getElementById("result").innerHTML = "Please enter both numbers.";
+            }
+            else {
+                document.getElementById("result").innerHTML = Number(a) * Number(b);
+            }
+        }
+        function Divide() {
+            let a = document.getElementById("NUM-1").value;
+            let b = document.getElementById("NUM-2").value;
+
+            if (a == "" || b == "") {
+                document.getElementById("result").innerHTML = "Please enter both numbers.";
+            }
+            else if (Number(b) == 0) {
+                document.getElementById("result").innerHTML = "Cannot divide by zero.";
+            }
+            else {
+                document.getElementById("result").innerHTML = Number(a) / Number(b);
+            }
+        }
+    </script>
+</body>
+</html>
